@@ -9,3 +9,8 @@
             } 
      ```
 * Hashtable does not allow duplicates
+* finding min sum  by multiplying values in 2 arrays
+ * Sort both arrays so that you will have values in increasing order.
+ * Now in second array go to last item and multiply with first item of first array.
+ * formula to go last element arr[arr.length -i -1]
+
