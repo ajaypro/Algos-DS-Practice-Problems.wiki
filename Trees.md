@@ -1,4 +1,6 @@
 ## Trees
 
-* Tree is binary when it has 2 children and which also has two children, this would be symmetric tree(mirror of itself)
+* Tree is binary when it has 2 children, this would be symmetric tree(mirror of itself)
 * Binary search tree will have two children with left child < root and right child > root. 
+* **BalancedTree** - is a self-balancing tree data structure that maintains sorted data and allows searches, a height-balanced binary tree is defined as a binary tree in which the depth of the two subtrees of every node never differ by more than 1. e.g - the B-tree is well suited for storage systems that read and write relatively large blocks of data, such as discs. It is commonly used in databases and file systems. 
+* **Trie** - a trie, also called digital tree or prefix tree, is a kind of search tree—an ordered tree data structure used to store a dynamic set or associative array where the keys are usually strings. Unlike a binary search tree, no node in the tree stores the key associated with that node; instead, its position in the tree defines the key with which it is associated. All the descendants of a node have a common prefix of the string associated with that node, and the root is associated with the empty string.
