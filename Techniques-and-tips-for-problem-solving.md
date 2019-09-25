@@ -14,3 +14,9 @@
  * Now in second array go to last item and multiply with first item of first array.
  * formula to go last element arr[arr.length -i -1]
 
+### Traversing in tree
+
+ * Defining logic : we check if node has left child and right child then we traverse to find the leaf node 
+ *  this is done by recursion, once a sub-tree is completed then it goes next sub-tree.
+ 
+
