@@ -18,5 +18,10 @@
 
  * Defining logic : we check if node has left child and right child then we traverse to find the leaf node 
  *  this is done by recursion, once a sub-tree is completed then it goes next sub-tree.
+
+### How to use DS tips
+
+* Try avoiding string as a key or value in hashmap as it does take linear time for hashing and also for any retrivel of
+    key or value, rather try to parse it as integer. 
  
 
